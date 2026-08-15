@@ -1,6 +1,6 @@
 """分析师角色：负责数据分析、逻辑推理、方案评估。"""
-from config import get_agent_config
-from llm_client import chat
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat
 
 AGENT_NAME = "analyst"
 EXPERT_DESC = "analyst（分析师）：负责数据分析、逻辑推理、方案评估"

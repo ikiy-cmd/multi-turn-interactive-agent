@@ -6,13 +6,8 @@
 2. summarize(requirement, results) -> str
    合并所有 worker 的执行结果（含失败项），生成面向用户的最终交付。
 """
-import sys
-from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-
-from config import get_agent_config  # noqa: E402
-from llm_client import chat, chat_json  # noqa: E402
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat, chat_json
 
 AGENT_NAME = "orchestrator"
 

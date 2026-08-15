@@ -1,6 +1,6 @@
 """通用助手角色：处理不属于任何专家的子任务，也作为未知专家类型的回退。"""
-from config import get_agent_config
-from llm_client import chat
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat
 
 AGENT_NAME = "general"
 EXPERT_DESC = "general（通用助手）：处理其他类型的任务"

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-turn-interactive-agent"
+version = "0.1.0"
+description = "开箱即用的多智能体协作基础框架：总 Agent（Orchestrator）拆分任务、并行派发给五位角色专家并汇总成完整答案。"
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["multi-agent", "orchestrator", "llm", "deepseek", "agent-framework", "openai-compatible"]
+dependencies = [
+    "openai>=1.30.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+mtia = "multi_turn_agent.main:main"
+
+[tool.setuptools.packages.find]
+include = ["multi_turn_agent*"]

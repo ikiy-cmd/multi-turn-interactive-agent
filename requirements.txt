@@ -1,2 +1,3 @@
+# 依赖以 pyproject.toml 的 [project.dependencies] 为准，二者保持一致
 openai>=1.30.0
 python-dotenv>=1.0.0

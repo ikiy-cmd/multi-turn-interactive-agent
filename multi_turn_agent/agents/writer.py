@@ -1,6 +1,6 @@
 """写作者角色：负责撰写文案、报告、文章等文字内容。"""
-from config import get_agent_config
-from llm_client import chat
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat
 
 AGENT_NAME = "writer"
 EXPERT_DESC = "writer（写作者）：负责撰写文案、报告、文章等文字内容"

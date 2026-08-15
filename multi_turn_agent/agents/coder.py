@@ -1,6 +1,6 @@
 """程序员角色：负责编写代码、设计技术方案、排查技术问题。"""
-from config import get_agent_config
-from llm_client import chat
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat
 
 AGENT_NAME = "coder"
 EXPERT_DESC = "coder（程序员）：负责编写代码、设计技术方案、排查技术问题"

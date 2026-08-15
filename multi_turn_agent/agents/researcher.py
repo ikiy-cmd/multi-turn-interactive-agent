@@ -1,6 +1,6 @@
 """研究员角色：负责信息收集、资料整理、背景调研。"""
-from config import get_agent_config
-from llm_client import chat
+from multi_turn_agent.config import get_agent_config
+from multi_turn_agent.llm_client import chat
 
 AGENT_NAME = "researcher"
 EXPERT_DESC = "researcher（研究员）：负责信息收集、资料整理、背景调研"

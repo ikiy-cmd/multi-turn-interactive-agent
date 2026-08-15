@@ -11,6 +11,8 @@ import os
 
 from dotenv import load_dotenv
 
+# 读取「当前工作目录」下的 .env。作为库被别的项目 import 时，cwd 即调用方项目根目录，
+# 因此用户只需在自己项目根目录放一个 .env 即可配置，无需改动本库。
 load_dotenv()
 
 DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "deepseek-chat")
